@@ -814,6 +814,7 @@ bool CGRAXMLCompile::CGRA::PreprocessPattern(json &top)
 	LOG(JSONARCH)  << "After JSON Begin :: %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n";
 	// std::cout << setw(4) << top << std::endl;
 	LOG(JSONARCH)  << "After JSON End :: %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n";
+	return true;
 }
 
 unordered_set<PE *> CGRAXMLCompile::CGRA::getAllPEList()
@@ -1848,4 +1849,5 @@ bool CGRAXMLCompile::CGRA::PreprocessInterSubmodConns(json &arch)
 			arch[mod_type]["CONNECTIONS"]["THIS." + new_internal_port_name].push_back(old_dest);
 		}
 	}
+	return true;
 }

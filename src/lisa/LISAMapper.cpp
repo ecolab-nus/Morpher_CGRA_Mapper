@@ -109,6 +109,7 @@ bool CGRAXMLCompile::LISAMapper::pass_lisa_arg(lisa_arguments la)
 	this->is_training = la.training;
 	this->max_training_iteration = la.max_training_iteration;
 	this->dfg_id = la.dfg_id;
+	return true;
 }
 
 void CGRAXMLCompile::LISAMapper::set_lisa_controller(arguments arg, int MII)
