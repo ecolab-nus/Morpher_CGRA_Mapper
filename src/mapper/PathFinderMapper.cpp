@@ -1975,6 +1975,7 @@ bool CGRAXMLCompile::PathFinderMapper::checkConflictedPortCompatibility()
 			searchStack.push(submod);
 		}
 	}
+	return true;
 }
 
 bool CGRAXMLCompile::PathFinderMapper::checkRegALUConflicts()
@@ -2047,6 +2048,7 @@ bool CGRAXMLCompile::PathFinderMapper::checkRegALUConflicts()
 		LOG(ROUTE) << "t=" << t << ","
 			  << "timeslice=" << timeslice_count << "\n";
 	}
+	return true;
 }
 
 bool CGRAXMLCompile::PathFinderMapper::checkDPFree(DataPath *dp, DFGNode *node, int &penalty)
@@ -2812,6 +2814,7 @@ std::set<CGRAXMLCompile::DFGNode *> CGRAXMLCompile::PathFinderMapper::getElders(
 	//
 	//
 	//	return res;
+	return {};
 }
 
 // I guess this is to satisfy recurrent data dependency.
@@ -3126,6 +3129,7 @@ int CGRAXMLCompile::PathFinderMapper::getFreeMEMPeDist(PE *currPE)
 	// 	//		int tdiff = std::abs()
 	// 	//		PE* destPE = this->cgra->PEArr
 	// }
+	return 0;
 }
 
 std::vector<CGRAXMLCompile::DataPath *> CGRAXMLCompile::PathFinderMapper::modifyMaxLatCandDest(

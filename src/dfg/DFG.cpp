@@ -309,6 +309,7 @@ DFGNode *DFG::findNode(int idx)
 			return &node;
 		}
 	}
+	return NULL;
 }
 
 DFGNode *DFG::getNodePtr(int it)

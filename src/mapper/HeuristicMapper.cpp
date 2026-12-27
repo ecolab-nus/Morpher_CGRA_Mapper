@@ -1738,6 +1738,7 @@ bool CGRAXMLCompile::HeuristicMapper::LeastCostPathDjk(Port *start, Port *end,
 	//		return true;
 	//
 	//
+	return false;
 }
 
 bool CGRAXMLCompile::HeuristicMapper::dataPathCheck(DataPath *dp,

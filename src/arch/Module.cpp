@@ -515,6 +515,7 @@ Port* Module::getSingleRegPort(std::string Pname)
 		}
 	}
 //	assert(false);
+	return NULL;
 }
 
 void Module::insertRegPort(std::string pName)
